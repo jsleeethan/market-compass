@@ -1,50 +1,47 @@
 {
-  "date": "2026-11-28",
-  "date_display": "2026년 11월 28일",
+  "date": "2026-11-29",
+  "date_display": "2026년 11월 29일",
   "indices_us": [
     {
       "name": "DOW JONES",
       "value": "50,774.94",
-      "change_pct": 1.26,
-      "note": "11/27 종가 (블랙프라이데이 단축장, 11/25 대비)"
+      "change_pct": 1.26
     },
     {
       "name": "S&P 500",
       "value": "7,297.49",
-      "change_pct": 1.62,
-      "note": "11/27 종가 (단축장, 11/25 대비)"
+      "change_pct": 1.62
     },
     {
       "name": "NASDAQ",
       "value": "24,129.50",
-      "change_pct": 2.32,
-      "note": "11/27 종가 (단축장, 11/25 대비)"
+      "change_pct": 2.32
     }
   ],
   "indices_extra": [
     {
       "name": "필라델피아 반도체 (SOX)",
-      "value": "9,186.71",
+      "value": "미확인",
       "change_pct": 4.76,
-      "note": "30개 구성종목 전부 상승. 종가 직후 시세로 최종치와 다소 차이 가능"
+      "note": "등락률 확인, 지수 레벨 미확인"
     },
     {
       "name": "MSCI 한국 (EWY)",
       "value": "$135.86",
       "change_pct": 5.16,
-      "note": "(SK하이닉스 ADR +7.5% 등 메모리 강세 감안, 수치 미확인)"
+      "note": "(미 반도체 급등 기준치)"
     },
     {
       "name": "MSCI 신흥국 (EEM)",
       "value": "$58.10",
       "change_pct": 3.01,
-      "note": "(위험자산 선호 회복 감안, 수치 미확인)"
+      "note": "(브라질 급등·미 증시 강세 감안)"
     },
     {
       "name": "코스피200 야간선물",
       "value": "미확인",
       "change_pct": 1.5,
-      "note": "추정 (미 반도체 급반등 감안, 수치 미확인)"
+      "note": "추정"
     }
   ],
   "heatmap": [
@@ -53,12 +50,12 @@
       "stocks": [
         {
           "ticker": "NVDA",
-          "weight": 30,
+          "weight": 40,
           "change_pct": 0.8
         },
         {
           "ticker": "AVGO",
-          "weight": 15,
+          "weight": 18,
           "change_pct": 3.82
         },
         {
@@ -72,8 +69,13 @@
           "change_pct": 7.6
         },
         {
+          "ticker": "WDC",
+          "weight": 1,
+          "change_pct": 7.22
+        },
+        {
           "ticker": "SNDK",
-          "weight": 2,
+          "weight": 1,
           "change_pct": 15.96
         }
       ]
@@ -82,24 +84,24 @@
       "sector": "대형기술주",
       "stocks": [
         {
+          "ticker": "MSFT",
+          "weight": 30,
+          "change_pct": 0.6
+        },
+        {
           "ticker": "AAPL",
           "weight": 28,
           "change_pct": 0.83
         },
         {
-          "ticker": "MSFT",
-          "weight": 24,
-          "change_pct": 0.6
-        },
-        {
-          "ticker": "GOOGL",
-          "weight": 20,
-          "change_pct": 0.68
-        },
-        {
           "ticker": "AMZN",
           "weight": 18,
           "change_pct": 3.96
+        },
+        {
+          "ticker": "META",
+          "weight": 12,
+          "change_pct": 3.13
         }
       ]
     },
@@ -108,53 +110,8 @@
       "stocks": [
         {
           "ticker": "TSLA",
-          "weight": 40,
+          "weight": 14,
           "change_pct": 5.22
-        },
-        {
-          "ticker": "GM",
-          "weight": 4,
-          "change_pct": 1.44
-        },
-        {
-          "ticker": "F",
-          "weight": 3,
-          "change_pct": 1.31
-        }
-      ]
-    },
-    {
-      "sector": "2차전지",
-      "stocks": [
-        {
-          "ticker": "ALB",
-          "weight": 3,
-          "change_pct": 1.75
-        },
-        {
-          "ticker": "QS",
-          "weight": 2,
-          "change_pct": 2.04
-        }
-      ]
-    },
-    {
-      "sector": "소프트웨어",
-      "stocks": [
-        {
-          "ticker": "CRM",
-          "weight": 10,
-          "change_pct": 0.51
-        },
-        {
-          "ticker": "ORCL",
-          "weight": 8,
-          "change_pct": 3.13
-        },
-        {
-          "ticker": "IBM",
-          "weight": 8,
-          "change_pct": 1.89
         }
       ]
     }
@@ -164,151 +121,185 @@
       "name_kr": "샌디스크",
       "ticker": "SNDK",
       "change_pct": 15.96,
-      "reason": "메모리·저장장치 랠리 속 반도체 반등을 주도"
+      "reason": "메모리 반도체주 반등 흐름에 동반 급등"
     },
     {
-      "name_kr": "시게이트",
-      "ticker": "STX",
-      "change_pct": 7.9,
-      "reason": "골드만삭스의 DRAM 공급 부족 전망으로 메모리·스토리지주 동반 강세"
+      "name_kr": "코히런트",
+      "ticker": "COHR",
+      "change_pct": 14.07,
+      "reason": "AI 하드웨어·광통신 관련주 강세 (루멘텀 +7.98%)"
     },
     {
       "name_kr": "마이크론",
       "ticker": "MU",
       "change_pct": 7.6,
-      "reason": "골드만삭스 DRAM 공급 부족 전망에 메모리 랠리"
-    },
-    {
-      "name_kr": "SK하이닉스",
-      "ticker": "SKHY",
-      "change_pct": 7.52,
-      "reason": "메모리 업황 개선 기대에 동반 상승"
+      "reason": "메모리주 반등으로 SOX 급등 주도"
     },
     {
       "name_kr": "웨스턴디지털",
       "ticker": "WDC",
       "change_pct": 7.22,
-      "reason": "스토리지·메모리 업종 강세 동참"
+      "reason": "메모리·스토리지 업종 동반 상승"
     },
     {
       "name_kr": "테슬라",
       "ticker": "TSLA",
       "change_pct": 5.22,
-      "reason": ""
+      "reason": "기술주 반등 속 강세 (별도 재료는 미확인)"
     },
     {
-      "name_kr": "엔비디아",
-      "ticker": "NVDA",
-      "change_pct": 0.8,
-      "reason": ""
+      "name_kr": "AMD",
+      "ticker": "AMD",
+      "change_pct": 4.56,
+      "reason": "반도체 업종 전반 반등"
     }
   ],
-  "movers_down": [],
+  "movers_down": [
+    {
+      "name_kr": "알보텍",
+      "ticker": "ALVO",
+      "change_pct": -12.35,
+      "reason": "미 법원이 얀센의 심포니 복제약 가처분 신청 인용, 항소 예정"
+    },
+    {
+      "name_kr": "버텍스 파마슈티컬스",
+      "ticker": "VRTX",
+      "change_pct": -5.24,
+      "reason": "FDA가 신장질환 신약 심사를 2027년 2월 28일로 연장"
+    },
+    {
+      "name_kr": "달러 트리",
+      "ticker": "DLTR",
+      "change_pct": -2.42,
+      "reason": "뚜렷한 재료 없음 (수급성 하락으로 추정)"
+    },
+    {
+      "name_kr": "사노피",
+      "ticker": "SNY",
+      "change_pct": -1.93,
+      "reason": "뚜렷한 재료 없음 (수급성 하락으로 추정)"
+    },
+    {
+      "name_kr": "이베이",
+      "ticker": "EBAY",
+      "change_pct": -1.91,
+      "reason": "뚜렷한 재료 없음 (수급성 하락으로 추정)"
+    }
+  ],
   "themes": [
     {
       "name": "반도체",
       "tag": "강세",
-      "comment": "SOX +4.69%, 30개 종목 전부 상승. 메모리주가 반등 주도"
+      "comment": "SOX +4.69%. 마이크론 +7.6%, AMD +4.6%, 엔비디아는 중국 데이터센터 블랙웰 보도로 +0.8%에 그침"
     },
     {
       "name": "자동차",
-      "tag": "중립",
-      "comment": "테슬라 등 개별 수치 미확인, 기술주 반등에 동조했을 것으로 추정"
+      "tag": "강세",
+      "comment": "테슬라 +5.22%. 기술주 반등에 동참 (타 완성차는 미확인)"
     },
     {
       "name": "2차전지",
       "tag": "중립",
-      "comment": "특이 재료 미확인, 시장 반등에 동조 추정"
+      "comment": "추정: 전용 데이터 미확보. 기술주 강세 속 위험선호 회복 정도로 해석"
     },
     {
       "name": "대형기술주",
       "tag": "강세",
-      "comment": "나스닥100 +2.61%로 이달 급락 후 기술주 매수세 유입"
+      "comment": "아마존 +3.96%, 메타 +3.13%, 애플 +0.83%, 마이크로소프트 +0.60%. 기술 섹터 +2.8%로 최강"
     },
     {
       "name": "소프트웨어",
       "tag": "중립",
-      "comment": "개별 수치 미확인, 나스닥 반등에 동조 추정"
+      "comment": "추정: 전용 데이터 미확보. 나스닥 +2.3% 반등에 동행했을 가능성"
     },
     {
       "name": "양자컴퓨터",
       "tag": "고변동",
-      "comment": "구체 수치 미확인, 위험선호 회복 시 변동성 확대 추정"
+      "comment": "추정: 당일 데이터 미확보. 위험자산 선호 회복 시 변동폭 확대되는 업종"
     },
     {
       "name": "비트코인",
       "tag": "중립",
-      "comment": "11/27 시세 미확인 (직전 약 6만 달러 부근, 추정)"
+      "comment": "추정: 당일 시세 미확보. 11월 중순 6만~7만 달러대로 1년 전보다 크게 낮은 약세 흐름"
     }
   ],
   "macro": [
     {
       "emoji": "🏦",
       "label": "미 10년물 국채금리",
-      "value": "약 4.85%",
-      "delta": "— 11/25 기준",
-      "dir": "neu",
-      "text": "11/27 종가는 미확인. 11/25 마감 약 4.85% (추정)"
+      "value": "4.94%",
+      "delta": "▲ +8.8bp",
+      "dir": "up",
+      "text": "주식 급반등에도 금리는 상승해 5%선에 근접. 긴축 우려 지속"
     },
     {
       "emoji": "🪙",
       "label": "연준 · FOMC",
-      "value": "인상 우려",
-      "delta": "12/9~10 FOMC",
-      "dir": "up",
-      "text": "CME FedWatch에서 12월 금리 인상 가능성이 크게 반영된 상태"
+      "value": "12월 8~9일 예정",
+      "delta": "금리 인상 경계",
+      "dir": "neu",
+      "text": "추정: 11월 중순 이후 연준 금리 인상 기대가 부각되는 분위기. 12월 FOMC 일정은 연준 공식 캘린더 기준"
     },
     {
       "emoji": "💱",
       "label": "원/달러 환율",
       "value": "미확인",
-      "delta": "—",
-      "dir": "neu",
-      "text": "수치 미확인. 시티는 달러가 주요 통화 대비 강세였다고 언급"
+      "delta": "▲ 달러 강세",
+      "dir": "down",
+      "text": "달러인덱스 104.05(+0.37%)로 달러 강세. 원/달러 종가는 미확보로 추정 해석"
     },
     {
       "emoji": "🛢️",
       "label": "WTI 유가",
-      "value": "약 $84",
-      "delta": "— 추정",
+      "value": "$83.08",
+      "delta": "▼ -0.72%",
       "dir": "neu",
-      "text": "호르무즈 해협 공급 우려로 80달러 중반 유지 (11/26 기준 추정)"
+      "text": "브렌트유는 $90.84(+0.22%). 금은 +2.91%($3,668.50), 은 +7.81%로 급등"
     },
     {
       "emoji": "📉",
       "label": "코스피 동향",
       "value": "미확인",
-      "delta": "반등 기대",
-      "dir": "neu",
-      "text": "11/27 종가 미확인. 미 반도체 급반등으로 월요일 반등 기대 (추정)"
+      "delta": "추정",
+      "dir": "up",
+      "text": "추정: 미 반도체 급등으로 월요일 코스피 반도체주 강세 출발 기대. 당일 종가 수치는 미확보"
     }
   ],
   "schedule": {
     "today": [
-      "미국 증시 휴장 (토요일). 다음 정규장은 11/30(월)"
+      "일요일: 미국·한국 증시 휴장",
+      "내일(11/30) 미 증시 정규장 재개 (9:30~16:00 ET)"
     ],
     "this_week": [
-      "11/30(월) 미국 증시 정규장 재개",
-      "12/1(화) ISM 제조업 PMI · JOLTS 구인건수"
+      "11/30(월): 미 증시 정규장, 한국 증시 개장",
+      "12/1(화) 10:00 ET: 미 구인·이직 보고서(JOLTS)",
+      "12/1(화) 추정: ISM 제조업지수 발표",
+      "12/4(금) 추정: 11월 미 고용보고서"
     ],
     "this_month": [
-      "12/4 11월 고용보고서 (비농업 신규고용 예상 9만 명, 실업률 4.1%)",
-      "12/9~10 FOMC 및 소비자물가지수(CPI) 발표"
+      "12/8~9: FOMC 정례회의 (연준 공식 일정 기준)",
+      "12/10 전후 추정: 미 11월 CPI",
+      "12/11 추정: 미 11월 PPI",
+      "12/18 추정: 네 마녀의 날(선물·옵션 동시만기)"
     ]
   },
-  "disclaimer": "본 리포트는 공개 뉴스 기반 자동 요약으로 투자 자문이 아닙니다. 일부 미확보 수치는 '추정'으로 표기됩니다. 히트맵의 MU·SNDK 외 종목 등락률은 SOX 전 종목 상승 사실에 근거한 추정치입니다.",
+  "disclaimer": "본 리포트는 공개 뉴스 기반 자동 요약으로 투자 자문이 아닙니다. 일부 미확보 수치는 '추정'으로 표기됩니다.",
   "sources": [
     {
-      "title": "TradingKey - Dow Gains Nearly 600 Points in Half-Day Session",
-      "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262325775-nasdaq-leads-black-friday-rally-dow-posts-best-week-since-2022-tradingkey"
+      "title": "Swingfolio - US Close Nov 27, 2026",
+      "url": "https://swingfolio.com/daily/us/2026-11-27/afternoon"
     },
     {
-      "title": "JBizNews - U.S. Stocks Close Sharply Higher in Shortened Black Friday Session",
+      "title": "StockTitan - Stock Market Today, November 27, 2026",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-27-2026"
+    },
+    {
+      "title": "JBizNews - 블랙프라이데이 단축장 마감",
       "url": "https://jbiznews.com/u-s-stocks-close-sharply-higher-in-shortened-black-friday-session-and-post-big-weekly-gains-dow-jones-industrial-average-up-1-18-sp-500-up-1-60-nasdaq-composite-up-2-31/"
     },
     {
-      "title": "The Company Chronicle - Before the bell (11/26)",
-      "url": "https://thecompanychronicle.com/story/before-the-bell-thanksgiving-november-26-2026"
+      "title": "The Company Chronicle - Stocks close Nov 27, 2026",
+      "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-1-6-percent-nasdaq-up-2-3-percent-vix-24-half-day-november-27-2026"
     },
     {
       "title": "Finnhub (정규장 종가)",
