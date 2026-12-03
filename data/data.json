@@ -1,47 +1,50 @@
 {
-  "date": "2026-12-03",
-  "date_display": "2026년 12월 3일",
+  "date": "2026-12-04",
+  "date_display": "2026년 12월 4일",
   "indices_us": [
     {
       "name": "DOW JONES",
-      "value": "51,257.32",
-      "change_pct": 0.68
+      "value": "미확인",
+      "change_pct": -0.17,
+      "note": "추정 (지수 종가 미확보)"
     },
     {
       "name": "S&P 500",
-      "value": "7,401.26",
-      "change_pct": -0.03
+      "value": "약 7,390 (SPY 739.18 기준)",
+      "change_pct": 0.04,
+      "note": "추정: SPY ETF 종가 기준"
     },
     {
       "name": "NASDAQ",
-      "value": "24,689.01",
-      "change_pct": -0.42
+      "value": "미확인",
+      "change_pct": 0.34,
+      "note": "추정 (지수 종가 미확보)"
     }
   ],
   "indices_extra": [
     {
       "name": "필라델피아 반도체 (SOX)",
       "value": "미확인",
-      "change_pct": -2.55,
-      "note": "추정 — 엔비디아·마이크론 등 칩주 약세 기반 추정치"
+      "change_pct": 4.35,
+      "note": "추정: NVDA -0.76% 참고"
     },
     {
       "name": "MSCI 한국 (EWY)",
-      "value": "$148.30",
-      "change_pct": -0.5,
-      "note": "— 미확보(0 표기)"
+      "value": "$155.19",
+      "change_pct": 4.65,
+      "note": "(미확보)"
     },
     {
       "name": "MSCI 신흥국 (EEM)",
-      "value": "$59.96",
-      "change_pct": -0.76,
-      "note": "— 미확보(0 표기)"
+      "value": "$60.55",
+      "change_pct": 0.98,
+      "note": "(미확보)"
     },
     {
       "name": "코스피200 야간선물",
       "value": "미확인",
-      "change_pct": 0,
-      "note": "추정 — 미확보(0 표기)"
+      "change_pct": 0.0,
+      "note": "추정 (미확보)"
     }
   ],
   "heatmap": [
@@ -50,23 +53,8 @@
       "stocks": [
         {
           "ticker": "NVDA",
-          "weight": 60,
-          "change_pct": -3.16
-        },
-        {
-          "ticker": "MU",
-          "weight": 15,
-          "change_pct": -1.65
-        },
-        {
-          "ticker": "SNDK",
-          "weight": 5,
-          "change_pct": -4.05
-        },
-        {
-          "ticker": "STX",
-          "weight": 5,
-          "change_pct": -2.74
+          "weight": 100,
+          "change_pct": -0.76
         }
       ]
     },
@@ -74,14 +62,9 @@
       "sector": "대형기술주",
       "stocks": [
         {
-          "ticker": "AAPL",
-          "weight": 30,
-          "change_pct": -0.07
-        },
-        {
-          "ticker": "MSFT",
-          "weight": 30,
-          "change_pct": 0.23
+          "ticker": "TSLA",
+          "weight": 45,
+          "change_pct": 0.04
         }
       ]
     },
@@ -90,13 +73,8 @@
       "stocks": [
         {
           "ticker": "TSLA",
-          "weight": 80,
-          "change_pct": 0.03
-        },
-        {
-          "ticker": "GM",
-          "weight": 10,
-          "change_pct": -4.39
+          "weight": 100,
+          "change_pct": 0.04
         }
       ]
     },
@@ -104,14 +82,9 @@
       "sector": "2차전지",
       "stocks": [
         {
-          "ticker": "ALB",
+          "ticker": "MVST",
           "weight": 10,
-          "change_pct": 0.67
-        },
-        {
-          "ticker": "QS",
-          "weight": 5,
-          "change_pct": 0.32
+          "change_pct": 34.28
         }
       ]
     },
@@ -119,99 +92,82 @@
       "sector": "소프트웨어",
       "stocks": [
         {
-          "ticker": "MSFT",
-          "weight": 40,
-          "change_pct": 0.23
-        },
-        {
-          "ticker": "ORCL",
-          "weight": 15,
-          "change_pct": -1.87
+          "ticker": "NTSK",
+          "weight": 10,
+          "change_pct": 30.76
         }
       ]
     }
   ],
   "movers_up": [
     {
-      "name_kr": "암젠",
-      "ticker": "AMGN",
-      "change_pct": 3.38,
-      "reason": "다우 구성종목으로 지수 상승을 이끈 강세(상세 사유 미확인)"
+      "name_kr": "아키트 퀀텀",
+      "ticker": "ARQQ",
+      "change_pct": 39.12,
+      "reason": "양자컴퓨터 테마 강세"
     },
     {
-      "name_kr": "테슬라",
-      "ticker": "TSLA",
-      "change_pct": 0.03,
-      "reason": "장중 소폭 상승, 종가 미확인(추정)"
+      "name_kr": "마이크로벤스트",
+      "ticker": "MVST",
+      "change_pct": 34.28,
+      "reason": "2차전지 소형주 급등 (사유 미확인)"
+    },
+    {
+      "name_kr": "넷스코프",
+      "ticker": "NTSK",
+      "change_pct": 30.76,
+      "reason": "보안 소프트웨어 급등 (사유 미확인)"
+    },
+    {
+      "name_kr": "퀀티뉴엄",
+      "ticker": "QNT",
+      "change_pct": 27.64,
+      "reason": "양자컴퓨터 테마 강세"
     }
   ],
   "movers_down": [
     {
-      "name_kr": "아스테라랩스",
-      "ticker": "ALAB",
-      "change_pct": -8.3,
-      "reason": "AI 칩주 동반 약세"
-    },
-    {
-      "name_kr": "샌디스크",
-      "ticker": "SNDK",
-      "change_pct": -4.05,
-      "reason": "엔비디아 수사 여파로 AI 메모리·저장장치주 동반 하락"
-    },
-    {
       "name_kr": "엔비디아",
       "ticker": "NVDA",
-      "change_pct": -3.16,
-      "reason": "젠슨 황 의회 증언·법무부 중국 밀수 수사 소환장 등 워싱턴發 규제 부담"
-    },
-    {
-      "name_kr": "시게이트",
-      "ticker": "STX",
-      "change_pct": -2.74,
-      "reason": "AI 하드웨어주 약세 동조"
-    },
-    {
-      "name_kr": "마이크론",
-      "ticker": "MU",
-      "change_pct": -1.65,
-      "reason": "엔비디아 악재에 반도체주 차익·경계 매물"
+      "change_pct": -0.76,
+      "reason": "고점 대비 조정 지속, 장중 반등 후 약보합 마감"
     }
   ],
   "themes": [
     {
       "name": "반도체",
       "tag": "약세",
-      "comment": "엔비디아發 규제 우려로 칩주 전반 하락, 나스닥 3일 랠리 중단"
+      "comment": "엔비디아 -0.8%, 연고점 대비 큰 폭 조정 국면"
     },
     {
       "name": "자동차",
       "tag": "중립",
-      "comment": "테슬라 장중 소폭 상승 외 특이 재료 없음(추정)"
+      "comment": "테슬라 보합권 (+0.04%)"
     },
     {
       "name": "2차전지",
       "tag": "중립",
-      "comment": "뚜렷한 재료 미확인(추정)"
+      "comment": "데이터 미확보, 소형주 일부 급등"
     },
     {
       "name": "대형기술주",
-      "tag": "약세",
-      "comment": "나스닥 -0.45%, 기술주 회피 속 다우로 순환매"
+      "tag": "중립",
+      "comment": "S&P500 ETF 보합 (+0.04%)"
     },
     {
       "name": "소프트웨어",
-      "tag": "중립",
-      "comment": "특이 동향 미확인(추정)"
+      "tag": "혼조",
+      "comment": "보안 SW 일부 급등 (넷스코프 +30%)"
     },
     {
       "name": "양자컴퓨터",
       "tag": "고변동",
-      "comment": "수치 미확인, 위험선호 변화에 민감(추정)"
+      "comment": "퀀티뉴엄·아키트 등 +27~39% 급등"
     },
     {
       "name": "비트코인",
       "tag": "중립",
-      "comment": "수치 미확인(추정)"
+      "comment": "데이터 미확보 (추정)"
     }
   ],
   "macro": [
@@ -219,25 +175,25 @@
       "emoji": "🏦",
       "label": "미 10년물 국채금리",
       "value": "미확인",
-      "delta": "▲ 상승(추정)",
-      "dir": "up",
-      "text": "노동시장 지표와 함께 국채금리가 오른 것으로 보도, 정확한 수치 미확보"
+      "delta": "-",
+      "dir": "neu",
+      "text": "수치 미확보 (추정 불가)"
     },
     {
       "emoji": "🪙",
       "label": "연준 · FOMC",
-      "value": "12/9 결정",
-      "delta": "금리 수준 미확인",
+      "value": "미확인",
+      "delta": "-",
       "dir": "neu",
-      "text": "금요일 고용보고서가 12월 FOMC 앞둔 핵심 변수"
+      "text": "12월 FOMC 회의 전 관망 분위기 (추정)"
     },
     {
       "emoji": "💱",
       "label": "원/달러 환율",
-      "value": "1,326.2원",
-      "delta": "▲ +0.1원",
+      "value": "미확인",
+      "delta": "-",
       "dir": "neu",
-      "text": "12/2 주간거래 종가, 전일 13.1원 급락 후 제한적 반등"
+      "text": "수치 미확보"
     },
     {
       "emoji": "🛢️",
@@ -245,51 +201,34 @@
       "value": "미확인",
       "delta": "-",
       "dir": "neu",
-      "text": "수치 미확보(추정)"
+      "text": "수치 미확보"
     },
     {
-      "emoji": "📈",
+      "emoji": "📉",
       "label": "코스피 동향",
-      "value": "5,348.86",
-      "delta": "▲ +1.22%",
-      "dir": "up",
-      "text": "외국인 9,541억 순매수, 5거래일 연속 상승. 코스닥 732.20(+0.07%)"
+      "value": "미확인",
+      "delta": "-",
+      "dir": "neu",
+      "text": "수치 미확보"
     }
   ],
   "schedule": {
     "today": [
-      "11월 ISM 서비스업 PMI",
-      "10월 공장주문",
-      "Kroger·Dollar General 실적(장 전), Ulta Beauty 실적(장 후)"
+      "미국 11월 고용보고서 발표 여부 확인 필요 (추정)"
     ],
     "this_week": [
-      "12/4(금) 미국 11월 고용보고서"
+      "주간 고용·소비 지표 확인 필요"
     ],
     "this_month": [
-      "12/9 연준 FOMC 금리 결정"
+      "12월 FOMC 정례회의",
+      "미국 11월 CPI 발표"
     ]
   },
-  "disclaimer": "본 리포트는 공개 뉴스 기반 자동 요약으로 투자 자문이 아닙니다. 일부 미확보 수치는 '추정'으로 표기되며, 히트맵의 0.0 등락률과 EWY·EEM·야간선물 0 값은 데이터 미확보 표시입니다.",
+  "disclaimer": "본 리포트는 공개 뉴스 기반 자동 요약으로 투자 자문이 아닙니다. 일부 미확보 수치는 '추정'으로 표기됩니다.",
   "sources": [
     {
-      "title": "Investing.com - US shares mixed at close",
-      "url": "https://uk.investing.com/news/stock-market-news/us-shares-mixed-at-close-of-trade-dow-jones-industrial-average-up-063-5014757"
-    },
-    {
-      "title": "Motley Fool - Stock Market Today, Dec. 2",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-surges-while-nasdaq-slides-as-investors-flee-tech-stocks/"
-    },
-    {
-      "title": "StockTitan - Stock Market Today Live, December 2, 2026",
-      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026"
-    },
-    {
-      "title": "24/7 Wall St. - SanDisk, Micron fall on Nvidia subpoena",
-      "url": "https://247wallst.com/investing/2026/12/02/sandisk-falls-5-micron-dips-2-as-dojs-nvidia-subpoena-in-china-smuggling-probes-hits-ai-chip-stocks-seagate-slides-3/"
-    },
-    {
-      "title": "아시아경제 - 코스피 5348.86 마감",
-      "url": "https://view.asiae.co.kr/article/2026120215343857806"
+      "title": "Financial Modeling Prep",
+      "url": "https://financialmodelingprep.com"
     },
     {
       "title": "Finnhub (정규장 종가)",
