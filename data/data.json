@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-05",
-  "date_display": "2026년 12월 5일",
+  "date": "2026-12-06",
+  "date_display": "2026년 12월 6일",
   "indices_us": [
     {
       "name": "DOW JONES",
@@ -12,7 +12,7 @@
       "name": "S&P 500",
       "value": "7,405.98",
       "change_pct": -1.5,
-      "note": "12/3(현지) 마감 기준 — 12/4 마감치 미확보, 추정 (등락률은 SPY 기준)"
+      "note": "12/3(현지) 마감 기준 — 12/4 마감치 미확보, 추정"
     },
     {
       "name": "NASDAQ",
@@ -26,7 +26,7 @@
       "name": "필라델피아 반도체 (SOX)",
       "value": "미확인",
       "change_pct": -6.59,
-      "note": "12/3(현지) 마감 기준, 반도체 강세(AMD 등 주도) — 12/4 마감치 미확보, 추정"
+      "note": "12/3(현지) 마감 기준 — 12/4 마감치 미확보, 추정"
     },
     {
       "name": "MSCI 한국 (EWY)",
@@ -55,6 +55,11 @@
           "ticker": "NVDA",
           "weight": 100,
           "change_pct": -7.81
+        },
+        {
+          "ticker": "AMD",
+          "weight": 25,
+          "change_pct": -8.01
         }
       ]
     },
@@ -62,8 +67,18 @@
       "sector": "대형기술주",
       "stocks": [
         {
+          "ticker": "AAPL",
+          "weight": 28,
+          "change_pct": -0.28
+        },
+        {
+          "ticker": "MSFT",
+          "weight": 26,
+          "change_pct": -3.66
+        },
+        {
           "ticker": "TSLA",
-          "weight": 45,
+          "weight": 12,
           "change_pct": -3.32
         }
       ]
@@ -85,6 +100,11 @@
           "ticker": "MVST",
           "weight": 10,
           "change_pct": -0.73
+        },
+        {
+          "ticker": "ALB",
+          "weight": 20,
+          "change_pct": -1.17
         }
       ]
     },
@@ -95,6 +115,11 @@
           "ticker": "NTSK",
           "weight": 10,
           "change_pct": -0.32
+        },
+        {
+          "ticker": "MSFT",
+          "weight": 100,
+          "change_pct": -3.66
         }
       ]
     }
@@ -108,22 +133,28 @@
       "reason": ""
     },
     {
-      "name_kr": "아키트 퀀텀",
-      "ticker": "ARQQ",
-      "change_pct": -8.18,
+      "name_kr": "AMD",
+      "ticker": "AMD",
+      "change_pct": -8.01,
       "reason": ""
     },
     {
       "name_kr": "엔비디아",
       "ticker": "NVDA",
       "change_pct": -7.81,
-      "reason": "고점 대비 조정 지속, 장중 반등 후 약보합 마감"
+      "reason": "상원 청문회, 중국 반출 인정 발언에 따른 수출규제 우려"
+    },
+    {
+      "name_kr": "다우 구성 종목 일부",
+      "ticker": "DIA",
+      "change_pct": -0.81,
+      "reason": "다우 -0.2% 하락, 개별 종목 미확보 (추정)"
     },
     {
       "name_kr": "마이크로벤스트",
       "ticker": "MVST",
       "change_pct": -0.73,
-      "reason": ""
+      "reason": "소형 2차전지주 약세 (추정)"
     },
     {
       "name_kr": "넷스코프",
@@ -136,32 +167,32 @@
     {
       "name": "반도체",
       "tag": "강세",
-      "comment": "12/3 SOX +3.9%, AMD 등 주도. 엔비디아는 -0.8%로 약세 (12/4 마감 미확보, 추정)"
+      "comment": "12/3 SOX +3.9% 반등, 엔비디아는 -0.8% (12/4 마감 미확보, 추정)"
     },
     {
       "name": "자동차",
       "tag": "중립",
-      "comment": "테슬라 보합권 (+0.04%)"
+      "comment": "테슬라 보합권, 데이터 제한적 (추정)"
     },
     {
       "name": "2차전지",
       "tag": "중립",
-      "comment": "데이터 미확보, 소형주 일부 급등"
+      "comment": "데이터 미확보 (추정)"
     },
     {
       "name": "대형기술주",
-      "tag": "중립",
-      "comment": "S&P500 ETF 보합 (+0.04%)"
+      "tag": "혼조",
+      "comment": "나스닥 +0.34%, 다우 -0.2%로 지수별 엇갈림"
     },
     {
       "name": "소프트웨어",
-      "tag": "혼조",
-      "comment": "사이버보안주 강세, 보안 SW 일부 급등 (넷스코프 +30%)"
+      "tag": "중립",
+      "comment": "사이버보안주 강세, 나머지는 제한적 (추정)"
     },
     {
       "name": "양자컴퓨터",
       "tag": "고변동",
-      "comment": "퀀티뉴엄·아키트 등 +27~39% 급등"
+      "comment": "관련주 일 등락폭 큰 흐름 지속 (추정)"
     },
     {
       "name": "비트코인",
@@ -181,10 +212,10 @@
     {
       "emoji": "🪙",
       "label": "연준 · FOMC",
-      "value": "미확인",
+      "value": "12월 회의 대기",
       "delta": "-",
       "dir": "neu",
-      "text": "12월 FOMC 회의 전 관망 분위기 (추정)"
+      "text": "11월 고용 결과와 12월 FOMC 경계감 (추정)"
     },
     {
       "emoji": "💱",
@@ -213,10 +244,10 @@
   ],
   "schedule": {
     "today": [
-      "미국 11월 고용보고서(12/4 현지 발표 예정분) 결과 확인 필요 (추정)"
+      "일요일 — 주요 일정 없음, 12/4 미 11월 고용보고서 결과 확인 필요 (추정)"
     ],
     "this_week": [
-      "다음 주 연준 FOMC 금리결정 전 관망 분위기"
+      "12월 FOMC 및 11월 CPI 등 주요 지표 확인 필요 (정확한 일정 미확보, 추정)"
     ],
     "this_month": [
       "12월 FOMC 정례회의",
@@ -226,20 +257,20 @@
   "disclaimer": "본 리포트는 공개 뉴스 기반 자동 요약으로 투자 자문이 아닙니다. 일부 미확보 수치는 '추정'으로 표기됩니다.",
   "sources": [
     {
-      "title": "Financial Modeling Prep",
-      "url": "https://financialmodelingprep.com"
+      "title": "머니투데이 - 뉴욕마감 12/3",
+      "url": "https://news.mtn.co.kr/article/2026120306222336750"
+    },
+    {
+      "title": "The Check - 미국증시 마감 12/3",
+      "url": "https://thecheck.co.kr/us-market-close-december-3-2026/"
+    },
+    {
+      "title": "La Nación (AP) - 12/3 지수",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-1232026-nid03122026/"
     },
     {
       "title": "Finnhub (정규장 종가)",
       "url": "https://finnhub.io"
-    },
-    {
-      "title": "서울데이터랩 - 미 증시 혼조 마감",
-      "url": "https://seoul.co.kr/news/economy/securities/2026/12/04/20261204500006"
-    },
-    {
-      "title": "이투데이 - 뉴욕증시 혼조 마감",
-      "url": "https://www.etoday.co.kr/news/view/2656717"
     }
   ],
   "price_source": "finnhub"
