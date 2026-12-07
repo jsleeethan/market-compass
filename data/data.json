@@ -1,50 +1,50 @@
 {
-  "date": "2026-12-07",
-  "date_display": "2026년 12월 7일",
+  "date": "2026-12-08",
+  "date_display": "2026년 12월 8일",
   "indices_us": [
     {
       "name": "DOW JONES",
-      "value": "50,760.79",
-      "change_pct": -0.81,
-      "note": "12/4(금) 정규장 마감 기준 (FMP)"
+      "value": "50,420.61",
+      "change_pct": -0.62,
+      "note": "12/7(월) 정규장 마감 기준 (뉴스핌)"
     },
     {
       "name": "S&P 500",
-      "value": "7,297.07",
-      "change_pct": -1.5,
-      "note": "12/4(금) 정규장 마감 기준 (FMP)"
+      "value": "7,222.54",
+      "change_pct": -0.95,
+      "note": "12/7(월) 정규장 마감 기준 (뉴스핌)"
     },
     {
       "name": "NASDAQ",
-      "value": "24,186.78",
-      "change_pct": -2.42,
-      "note": "12/4(금) 정규장 마감 기준 (FMP)"
+      "value": "23,826.04",
+      "change_pct": -1.43,
+      "note": "12/7(월) 정규장 마감 기준 (뉴스핌)"
     }
   ],
   "indices_extra": [
     {
       "name": "필라델피아 반도체 (SOX)",
-      "value": "미확인",
-      "change_pct": -6.59,
-      "note": "추정 (엔비디아·AMD -8%대 급락 감안한 대략치)"
+      "value": "-",
+      "change_pct": -4.17,
+      "note": "등락률만 확인(치킨스탁 -4.19%, 뉴스핌 -3.96%대), 종가 미확인"
     },
     {
       "name": "MSCI 한국 (EWY)",
-      "value": "$148.08",
-      "change_pct": -4.58,
-      "note": "(미확보)"
+      "value": "$144.15",
+      "change_pct": -2.65,
+      "note": "(반도체 급락·나스닥 약세 반영, 미확인)"
     },
     {
       "name": "MSCI 신흥국 (EEM)",
-      "value": "$59.13",
-      "change_pct": -2.35,
-      "note": "(미확보)"
+      "value": "$58.03",
+      "change_pct": -1.86,
+      "note": "(위험회피 분위기 반영, 미확인)"
     },
     {
       "name": "코스피200 야간선물",
-      "value": "미확인",
-      "change_pct": 0.0,
-      "note": "추정 (미확보)"
+      "value": "-",
+      "change_pct": -1.5,
+      "note": "추정 (미확인)"
     }
   ],
   "heatmap": [
@@ -53,13 +53,28 @@
       "stocks": [
         {
           "ticker": "NVDA",
-          "weight": 100,
-          "change_pct": -7.81
+          "weight": 40,
+          "change_pct": -5.72
+        },
+        {
+          "ticker": "AVGO",
+          "weight": 14,
+          "change_pct": -2.19
+        },
+        {
+          "ticker": "TSM",
+          "weight": 14,
+          "change_pct": -4.91
         },
         {
           "ticker": "AMD",
-          "weight": 22,
-          "change_pct": -8.01
+          "weight": 6,
+          "change_pct": -4.98
+        },
+        {
+          "ticker": "MU",
+          "weight": 4,
+          "change_pct": -6.73
         }
       ]
     },
@@ -69,27 +84,27 @@
         {
           "ticker": "AAPL",
           "weight": 28,
-          "change_pct": -0.28
+          "change_pct": 1.04
         },
         {
           "ticker": "MSFT",
           "weight": 26,
-          "change_pct": -3.66
+          "change_pct": 1.9
         },
         {
           "ticker": "GOOGL",
           "weight": 20,
-          "change_pct": -2.17
+          "change_pct": 0.83
         },
         {
           "ticker": "AMZN",
           "weight": 16,
-          "change_pct": -1.65
+          "change_pct": 0.29
         },
         {
           "ticker": "META",
-          "weight": 10,
-          "change_pct": -0.29
+          "weight": 12,
+          "change_pct": 3.98
         }
       ]
     },
@@ -98,8 +113,18 @@
       "stocks": [
         {
           "ticker": "TSLA",
-          "weight": 100,
-          "change_pct": -3.32
+          "weight": 60,
+          "change_pct": -10.36
+        },
+        {
+          "ticker": "GM",
+          "weight": 6,
+          "change_pct": -0.05
+        },
+        {
+          "ticker": "F",
+          "weight": 5,
+          "change_pct": 1.09
         }
       ]
     },
@@ -108,13 +133,13 @@
       "stocks": [
         {
           "ticker": "ALB",
-          "weight": 20,
-          "change_pct": -1.17
+          "weight": 4,
+          "change_pct": -0.4
         },
         {
-          "ticker": "MVST",
-          "weight": 10,
-          "change_pct": -0.73
+          "ticker": "QS",
+          "weight": 2,
+          "change_pct": -8.75
         }
       ]
     },
@@ -123,152 +148,177 @@
       "stocks": [
         {
           "ticker": "MSFT",
-          "weight": 100,
-          "change_pct": -3.66
+          "weight": 30,
+          "change_pct": 1.9
         },
         {
-          "ticker": "NTSK",
+          "ticker": "ORCL",
+          "weight": 12,
+          "change_pct": -2.79
+        },
+        {
+          "ticker": "CRM",
+          "weight": 8,
+          "change_pct": -0.01
+        },
+        {
+          "ticker": "PLTR",
           "weight": 10,
-          "change_pct": -0.32
+          "change_pct": -0.2
         }
       ]
     }
   ],
-  "movers_up": [],
-  "movers_down": [
+  "movers_up": [
     {
-      "name_kr": "AMD",
-      "ticker": "AMD",
-      "change_pct": -8.01,
-      "reason": "반도체 섹터 동반 급락 (개별 사유 미확인)"
+      "name_kr": "모덱서스솔루션스",
+      "ticker": "MODX",
+      "change_pct": 32.62,
+      "reason": "삼성전자가 약 150억 달러 규모 인수를 위해 막바지 협상 중이라는 블룸버그 보도"
     },
     {
-      "name_kr": "엔비디아",
-      "ticker": "NVDA",
-      "change_pct": -7.81,
-      "reason": "중국 반출 인정 발언에 따른 수출규제 우려"
-    },
-    {
-      "name_kr": "비트코인(참고)",
-      "ticker": "BTC",
-      "change_pct": -7.08,
-      "reason": ""
-    },
-    {
-      "name_kr": "마이크로소프트",
-      "ticker": "MSFT",
-      "change_pct": -3.66,
-      "reason": "기술주 전반 약세 (개별 사유 미확인)"
-    },
-    {
-      "name_kr": "테슬라",
-      "ticker": "TSLA",
-      "change_pct": -3.32,
-      "reason": "성장주 매도세 동반 하락 (추정)"
+      "name_kr": "메타플랫폼",
+      "ticker": "META",
+      "change_pct": 3.98,
+      "reason": "유럽에서 AI 에이전트 '뮤즈' 출시"
     },
     {
       "name_kr": "알파벳",
       "ticker": "GOOGL",
-      "change_pct": -2.17,
-      "reason": "기술주 약세 동반 (추정)"
+      "change_pct": 0.83,
+      "reason": "통신서비스 섹터(+1.68%) 강세 속 상대적 안전 선호"
+    }
+  ],
+  "movers_down": [
+    {
+      "name_kr": "테슬라",
+      "ticker": "TSLA",
+      "change_pct": -10.36,
+      "reason": "스페이스X와의 합병 협상이 기업가치 평가 등 조건 불일치로 무산"
+    },
+    {
+      "name_kr": "엔비디아",
+      "ticker": "NVDA",
+      "change_pct": -5.72,
+      "reason": "10-Q 제출 지연과 내부통제 중대 결함 인정, CEO 관련 보도로 이틀 연속 급락"
+    },
+    {
+      "name_kr": "스페이스X",
+      "ticker": "SPACEX",
+      "change_pct": -2.89,
+      "reason": "테슬라와의 합병 무산 여파 (비상장/관련 거래 기준 보도)"
     }
   ],
   "themes": [
     {
       "name": "반도체",
       "tag": "약세",
-      "comment": "엔비디아·AMD 각 -8% 안팎 급락, SOX 큰 폭 하락 추정"
+      "comment": "SOX 약 -4%. 엔비디아 회계·CEO 악재로 AI 반도체 전반 투매"
     },
     {
       "name": "자동차",
       "tag": "약세",
-      "comment": "테슬라 -3.3%, 성장주 매도 동반"
+      "comment": "테슬라 -10%대 급락. 스페이스X 합병 무산 충격"
     },
     {
       "name": "2차전지",
-      "tag": "중립",
-      "comment": "알베마를 등 소폭 하락, 데이터 제한적 (추정)"
+      "tag": "약세",
+      "comment": "임의소비재·산업재 약세 속 동반 하락 추정"
     },
     {
       "name": "대형기술주",
-      "tag": "약세",
-      "comment": "나스닥 -2.4%, MSFT -3.7%·GOOGL -2.2%, 애플은 -0.3%로 방어"
+      "tag": "혼조",
+      "comment": "메타 +4%, 알파벳 +0.9% 선방 vs 엔비디아·테슬라 급락"
     },
     {
       "name": "소프트웨어",
-      "tag": "약세",
-      "comment": "마이크로소프트 -3.7% 영향 (추정)"
+      "tag": "중립",
+      "comment": "기술 섹터 -1.87% 속 소폭 약세 추정, 이번 주 어도비 실적 대기"
     },
     {
       "name": "양자컴퓨터",
       "tag": "고변동",
-      "comment": "위험자산 변동성 확대 속 등락폭 클 것 (추정)"
+      "comment": "위험회피 속 변동성 확대 추정 (개별 수치 미확인)"
     },
     {
       "name": "비트코인",
-      "tag": "강세",
-      "comment": "약 $46,450, 24시간 +8%, 다만 고점 대비 크게 낮은 수준"
+      "tag": "중립",
+      "comment": "확인된 수치 없음. 위험자산 약세와 FOMC 앞두고 관망 추정"
     }
   ],
   "macro": [
     {
       "emoji": "🏦",
       "label": "미 10년물 국채금리",
-      "value": "미확인",
-      "delta": "-",
-      "dir": "neu",
-      "text": "수치 미확보"
+      "value": "5.00%",
+      "delta": "▼ -1.8bp",
+      "dir": "down",
+      "text": "5.004%로 소폭 하락, 2년물 4.80%. 5%대 고금리 부담 지속"
     },
     {
       "emoji": "🪙",
       "label": "연준 · FOMC",
-      "value": "12월 회의 대기",
-      "delta": "-",
-      "dir": "neu",
-      "text": "12월 FOMC 경계감 (추정)"
+      "value": "9일 결정",
+      "delta": "인상 전망",
+      "dir": "up",
+      "text": "뉴스핌은 시장이 25bp 인상을 사실상 기정사실로 본다고 보도. 워시 의장 발언 주목"
     },
     {
       "emoji": "💱",
       "label": "원/달러 환율",
       "value": "미확인",
-      "delta": "-",
+      "delta": "달러지수 104.65",
       "dir": "neu",
-      "text": "수치 미확보, 위험회피 시 원화 약세 압력 (추정)"
+      "text": "원/달러 수치는 미확보(추정). 달러인덱스는 -0.24%로 21개월 고점에서 소폭 후퇴"
     },
     {
       "emoji": "🛢️",
       "label": "WTI 유가",
-      "value": "미확인",
-      "delta": "-",
-      "dir": "neu",
-      "text": "수치 미확보"
+      "value": "$81.59",
+      "delta": "▼ -1.88%",
+      "dir": "down",
+      "text": "공급 과잉 전망에 하락. 브렌트 $89.89(-1.9%)"
     },
     {
       "emoji": "📉",
       "label": "코스피 동향",
-      "value": "미확인",
-      "delta": "-",
+      "value": "약세 출발 추정",
+      "delta": "추정",
       "dir": "down",
-      "text": "미 기술주 급락으로 반도체 중심 약세 출발 우려 (추정)"
+      "text": "미 반도체 급락과 엔비디아 악재로 반도체 중심 부담. 코스피 종가·야간선물은 미확인"
     }
   ],
   "schedule": {
     "today": [
-      "월요일 — 미 기술주 급락 후 코스피 대응 주목 (구체 일정 미확보, 추정)"
+      "FOMC 금리 결정 전 관망 장세 (결정은 현지 12/9)",
+      "엔비디아 악재 후속 및 테슬라·스페이스X 합병 무산 파장 점검"
     ],
     "this_week": [
-      "미 11월 CPI 등 물가 지표 (정확한 일정 미확보, 추정)"
+      "12/9 FOMC 금리 결정 및 파월 후임 의장 기자회견",
+      "12/10 미국 CPI 발표",
+      "12/10 젠슨 황 엔비디아 CEO 하원 정보위 기밀 청문회",
+      "브로드컴·어도비 분기 실적 발표"
     ],
     "this_month": [
-      "12월 FOMC 정례회의",
-      "미국 11월 CPI 발표"
+      "12월 FOMC 결과 및 연말 금리 경로 확인",
+      "연방정부 예산·셧다운 관련 협상",
+      "미국 연말 쇼핑 시즌 소비 지표",
+      "12월 네 마녀의 날(선물·옵션 동시 만기) 전후 변동성"
     ]
   },
-  "disclaimer": "본 리포트는 공개 뉴스 기반 자동 요약으로 투자 자문이 아닙니다. 일부 미확보 수치는 '추정'으로 표기됩니다.",
+  "disclaimer": "본 리포트는 공개 뉴스 기반 자동 요약으로 투자 자문이 아닙니다. 일부 미확보 수치는 '추정'으로 표기되며, 히트맵의 일부 종목 등락률과 EWY·EEM·야간선물 수치는 추정치입니다.",
   "sources": [
     {
-      "title": "Financial Modeling Prep (12/4 종가·시세)",
-      "url": "https://financialmodelingprep.com"
+      "title": "뉴스핌 - 뉴욕증시 마감",
+      "url": "https://www.newspim.com/news/view/20261208000027"
+    },
+    {
+      "title": "아시아경제 - 일제히 하락 마감, 스페이스X·테슬라 합병 무산",
+      "url": "https://view.asiae.co.kr/article/2026120806151581345"
+    },
+    {
+      "title": "치킨스탁 - 미국 증시 리포트 12/8",
+      "url": "https://www.chickstockfi.com/report/2026-12-08?market=us"
     },
     {
       "title": "Finnhub (정규장 종가)",
