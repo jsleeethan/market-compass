@@ -1,47 +1,29 @@
 {
-  "date": "2026-12-11",
-  "date_display": "2026년 12월 11일",
+  "date": "2026-12-12",
+  "date_display": "2026년 12월 12일",
   "indices_us": [
     {
       "name": "DOW JONES",
-      "value": "49,148.59",
-      "change_pct": -3.16
+      "value": "48,993.88",
+      "change_pct": -0.28
     },
     {
       "name": "S&P 500",
-      "value": "7,046.57",
-      "change_pct": -2.93
+      "value": "7,066.17",
+      "change_pct": 0.25
     },
     {
       "name": "NASDAQ",
-      "value": "23,334.34",
-      "change_pct": -3.02
+      "value": "23,587.96",
+      "change_pct": 1.0
     }
   ],
   "indices_extra": [
     {
       "name": "필라델피아 반도체 (SOX)",
-      "value": "8,794.95",
-      "change_pct": -5.02,
-      "note": "엔스케일 데이터센터 중단 여파"
-    },
-    {
-      "name": "MSCI 한국 (EWY)",
-      "value": "$142.93",
-      "change_pct": -5.26,
-      "note": "미확인"
-    },
-    {
-      "name": "MSCI 신흥국 (EEM)",
-      "value": "$57.00",
-      "change_pct": -3.39,
-      "note": "미확인"
-    },
-    {
-      "name": "코스피200 야간선물",
       "value": "미확인",
-      "change_pct": -3.0,
-      "note": "미확인 · 추정"
+      "change_pct": 3.89,
+      "note": "추정 — 3배 레버리지 ETF SOXL +10.4% 및 마이크론·브로드컴 급등 기준 역산"
     }
   ],
   "heatmap": [
@@ -51,22 +33,22 @@
         {
           "ticker": "NVDA",
           "weight": 40,
-          "change_pct": -5.46
+          "change_pct": 1.56
         },
         {
           "ticker": "AVGO",
           "weight": 18,
-          "change_pct": 1.99
+          "change_pct": 8.72
         },
         {
           "ticker": "MU",
           "weight": 8,
-          "change_pct": -3.97
+          "change_pct": 6.62
         },
         {
           "ticker": "AMD",
-          "weight": 8,
-          "change_pct": -6.94
+          "weight": 7,
+          "change_pct": 3.15
         }
       ]
     },
@@ -74,24 +56,24 @@
       "sector": "대형기술주",
       "stocks": [
         {
-          "ticker": "AAPL",
-          "weight": 28,
-          "change_pct": -3.08
+          "ticker": "MSFT",
+          "weight": 30,
+          "change_pct": -0.38
         },
         {
-          "ticker": "MSFT",
-          "weight": 26,
-          "change_pct": -3.56
+          "ticker": "AAPL",
+          "weight": 28,
+          "change_pct": -0.81
         },
         {
           "ticker": "GOOGL",
-          "weight": 18,
-          "change_pct": -3.74
+          "weight": 22,
+          "change_pct": -1.15
         },
         {
-          "ticker": "AMZN",
-          "weight": 16,
-          "change_pct": -2.97
+          "ticker": "TSLA",
+          "weight": 9,
+          "change_pct": 0.37
         }
       ]
     },
@@ -100,33 +82,8 @@
       "stocks": [
         {
           "ticker": "TSLA",
-          "weight": 60,
-          "change_pct": -0.33
-        },
-        {
-          "ticker": "GM",
-          "weight": 6,
-          "change_pct": -1.62
-        },
-        {
-          "ticker": "F",
-          "weight": 5,
-          "change_pct": -0.95
-        }
-      ]
-    },
-    {
-      "sector": "2차전지",
-      "stocks": [
-        {
-          "ticker": "ALB",
-          "weight": 5,
-          "change_pct": -4.5
-        },
-        {
-          "ticker": "QS",
-          "weight": 3,
-          "change_pct": -5.82
+          "weight": 100,
+          "change_pct": 0.37
         }
       ]
     },
@@ -135,150 +92,197 @@
       "stocks": [
         {
           "ticker": "MSFT",
-          "weight": 30,
-          "change_pct": -3.56
-        },
-        {
-          "ticker": "ORCL",
-          "weight": 14,
-          "change_pct": -2.61
+          "weight": 40,
+          "change_pct": -0.38
         },
         {
           "ticker": "PLTR",
+          "weight": 20,
+          "change_pct": -0.57
+        },
+        {
+          "ticker": "CRM",
           "weight": 12,
-          "change_pct": -4.0
+          "change_pct": -2.87
         }
       ]
     }
   ],
-  "movers_up": [],
-  "movers_down": [
+  "movers_up": [
     {
-      "name_kr": "엔비디아",
-      "ticker": "NVDA",
-      "change_pct": -5.46,
-      "reason": "투자처 엔스케일의 데이터센터 건설 중단·규제 리스크로 2026년 저점 근접"
+      "name_kr": "브로드컴",
+      "ticker": "AVGO",
+      "change_pct": 8.72,
+      "reason": "반도체 반등을 주도하며 급등"
     },
     {
       "name_kr": "마이크론",
       "ticker": "MU",
-      "change_pct": -3.97,
-      "reason": "AI 자금난 우려에 반도체 동반 매도"
+      "change_pct": 6.62,
+      "reason": "메모리 반도체 강세로 사상 고가권 유지"
     },
     {
-      "name_kr": "테슬라",
-      "ticker": "TSLA",
-      "change_pct": -0.33,
-      "reason": ""
+      "name_kr": "스페이스X",
+      "ticker": "SPCX",
+      "change_pct": 3.98,
+      "reason": "144.76달러로 마감, 140달러 상회 회복"
+    },
+    {
+      "name_kr": "AMD",
+      "ticker": "AMD",
+      "change_pct": 3.15,
+      "reason": "반도체 반등에 동참"
+    },
+    {
+      "name_kr": "SK하이닉스 ADR",
+      "ticker": "SKM",
+      "change_pct": 0.76,
+      "reason": "메모리·반도체 동반 강세"
+    }
+  ],
+  "movers_down": [
+    {
+      "name_kr": "아이렌",
+      "ticker": "IREN",
+      "change_pct": -12.23,
+      "reason": "AI 인프라(네오클라우드) 투자 불안으로 매도"
+    },
+    {
+      "name_kr": "코어위브",
+      "ticker": "CRWV",
+      "change_pct": -7.24,
+      "reason": "AI 데이터센터 투자 우려 지속"
+    },
+    {
+      "name_kr": "네비우스",
+      "ticker": "NBIS",
+      "change_pct": -6.58,
+      "reason": "네오클라우드 업종 동반 약세"
+    },
+    {
+      "name_kr": "셰브론",
+      "ticker": "CVX",
+      "change_pct": -5.53,
+      "reason": "국제유가 급락 여파로 다우 최대 낙폭"
+    },
+    {
+      "name_kr": "세일즈포스",
+      "ticker": "CRM",
+      "change_pct": -2.87,
+      "reason": "소프트웨어주 약세, 다우 하락 요인"
     }
   ],
   "themes": [
     {
       "name": "반도체",
-      "tag": "약세",
-      "comment": "SOX -4.69%, AI 데이터센터 자금난 우려로 급락"
+      "tag": "강세",
+      "comment": "브로드컴 +8.7%, 마이크론 +6.6%로 기술주 반등 주도. 다만 주간 기준으론 여전히 큰 낙폭"
     },
     {
       "name": "자동차",
       "tag": "중립",
-      "comment": "테슬라 -0.33%로 상대적 선방, 나머지 업체는 추정 약세"
+      "comment": "테슬라 +0.37%로 보합권. 업종 전반 데이터는 미확보(추정)"
     },
     {
       "name": "2차전지",
-      "tag": "약세",
-      "comment": "금리 인상 경계감에 성장주 전반 하락 (추정)"
+      "tag": "중립",
+      "comment": "관련 종목 시세 미확인(추정). 뚜렷한 재료 없음"
     },
     {
       "name": "대형기술주",
-      "tag": "약세",
-      "comment": "나스닥 -3.03%, 빅테크 동반 하락 (개별 수치 추정)"
+      "tag": "혼조",
+      "comment": "애플 -0.8%, 알파벳 -1.2%, 마이크로소프트 -0.4%, 엔비디아 +1.5%"
     },
     {
       "name": "소프트웨어",
       "tag": "약세",
-      "comment": "AI 투자 불안과 긴축 공포로 하락 (추정)"
+      "comment": "세일즈포스 -2.9%, 팔란티어 -0.6% 등 약세"
     },
     {
       "name": "양자컴퓨터",
       "tag": "고변동",
-      "comment": "위험자산 회피 국면에서 변동성 확대 (추정)"
+      "comment": "구체 시세 미확인(추정). 위험자산 변동성에 연동"
     },
     {
       "name": "비트코인",
-      "tag": "약세",
-      "comment": "이날 시세 미확인, 위험자산 회피 영향 (추정)"
+      "tag": "고변동",
+      "comment": "연준 금리 인상 이후 위험자산 불안 속 5만달러 안팎 등락(추정)"
     }
   ],
   "macro": [
     {
       "emoji": "🏦",
       "label": "미 10년물 국채금리",
-      "value": "미확인",
-      "delta": "▼ 하락 (추정)",
+      "value": "약 4.87%",
+      "delta": "▼ 약 -4bp",
       "dir": "down",
-      "text": "증시 급락에 안전자산 선호로 국채 가격 상승, 금리 하락 (수치 미확인)"
+      "text": "장중 기준 추정치. 금리 인상 국면으로 5% 근처 고금리 부담 지속"
     },
     {
       "emoji": "🪙",
       "label": "연준 · FOMC",
-      "value": "4.00~4.25%",
-      "delta": "▲ 25bp 인상",
+      "value": "금리 인상",
+      "delta": "4.00~4.25%",
       "dir": "up",
-      "text": "전일 25bp 인상, 내년 두 차례 추가 인상 가능성 시사. 11월 CPI 3.7%"
+      "text": "이번 주 인상 단행, 내년 2~3회 추가 인상 전망(보도 기준, 확인 필요)"
     },
     {
       "emoji": "💱",
       "label": "원/달러 환율",
       "value": "미확인",
-      "delta": "▲ 강달러 (추정)",
-      "dir": "down",
-      "text": "위험회피로 원화 약세 압력 예상 (수치 미확인)"
+      "delta": "—",
+      "dir": "neu",
+      "text": "당일 종가 미확보. 외국인 순매도 지속 시 원화 약세 압력(추정)"
     },
     {
       "emoji": "🛢️",
       "label": "WTI 유가",
       "value": "미확인",
-      "delta": "미확인",
-      "dir": "neu",
-      "text": "이날 수치 미확보, 성장 둔화 우려는 하방 요인"
+      "delta": "▼ 급락",
+      "dir": "down",
+      "text": "셰브론 -5.5%로 미루어 유가 급락. 정확한 수치는 미확보(추정)"
     },
     {
       "emoji": "📉",
       "label": "코스피 동향",
-      "value": "하락 출발 예상",
-      "delta": "추정",
+      "value": "약세 흐름",
+      "delta": "외인 순매도",
       "dir": "down",
-      "text": "미 증시·반도체 급락 여파로 약세 출발 가능성 (추정)"
+      "text": "12월 9일 외인·기관 매도로 1%대 하락. 11일 종가 미확보(추정). 미 반도체 반등은 긍정적"
     }
   ],
   "schedule": {
     "today": [
-      "미국 12월 11일(금) 지표 발표 여부 확인 필요 (추정)",
-      "미 증시 급락 이후 코스피 반도체주 반응 주목"
+      "미국 증시 휴장(토요일)",
+      "주말 뉴스 및 연준 인상 이후 시장 반응 점검"
     ],
     "this_week": [
-      "연준 인상 이후 증시 변동성(VIX 25.7) 추이",
-      "연말 절세 매도 및 주요 AI 데이터센터 자금조달 뉴스"
+      "12/15~19 다음 주 미국 주요 경제지표 및 연준 인사 발언 (세부 일정 추정)",
+      "12/18 네 마녀의 날(선물·옵션 동시 만기)"
     ],
     "this_month": [
-      "12월 18일 선물·옵션 동시만기일(쿼드러플 위칭)",
-      "12월 25일 미 증시 휴장",
-      "연말 배당락·산타랠리 여부"
+      "12/24 미 증시 조기 폐장",
+      "12/25 미 증시 휴장(크리스마스)",
+      "12월 말 연말 포지션 정리 및 배당락 시즌"
     ]
   },
-  "disclaimer": "본 리포트는 공개 뉴스 기반 자동 요약으로 투자 자문이 아닙니다. 일부 미확보 수치는 '추정'으로 표기되며, 히트맵의 일부 종목 등락률과 일부 테마 코멘트는 추정치입니다.",
+  "disclaimer": "본 리포트는 공개 뉴스 기반 자동 요약으로 투자 자문이 아닙니다. 일부 미확보 수치는 '추정'으로 표기됩니다.",
   "sources": [
     {
-      "title": "뉴스1 - [뉴욕마감]AI 자금난·추가 긴축 공포에 급락",
-      "url": "https://www.news1.kr/world/international-economy/6383338"
+      "title": "파이낸셜뉴스 - 뉴욕증시 마감 (2026.12.12)",
+      "url": "https://www.fnnews.com/news/202612120623461719"
     },
     {
-      "title": "서울신문 - 미 뉴욕증시 급락 마감",
-      "url": "https://www.seoul.co.kr/news/economy/2026/12/11/20261211500008"
+      "title": "아주경제 - 뉴욕증시 마감 (12/10 급락)",
+      "url": "https://www.ajunews.com/view/20261211071702661"
     },
     {
-      "title": "이투데이 - 뉴욕증시, AI·인플레이션·긴축 삼중고에 급락",
-      "url": "https://www.etoday.co.kr/news/view/2659629"
+      "title": "Eurasia Business News - Stock Market Today, December 11",
+      "url": "https://eurasiabusinessnews.com/2026/12/11/stock-market-today-december-11-wall-street-rebounds-after-the-years-broadest-selloff-gold-at-3726/"
+    },
+    {
+      "title": "머니투데이 - 코스피 마감 (2026.12.09)",
+      "url": "https://www.mt.co.kr/article/2026120915511056128"
     },
     {
       "title": "Finnhub (정규장 종가)",
