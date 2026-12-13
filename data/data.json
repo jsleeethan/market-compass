@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-13",
-  "date_display": "2026년 12월 13일",
+  "date": "2026-12-14",
+  "date_display": "2026년 12월 14일",
   "indices_us": [
     {
       "name": "DOW JONES",
@@ -253,8 +253,9 @@
   ],
   "schedule": {
     "today": [
-      "미국 증시 휴장(일요일)",
-      "12/11 마감 기준 데이터. 연준 인상 이후 시장 반응 및 주말 뉴스 점검"
+      "12/14(월) 미 증시 정상 개장 — 12/11(금) 마감 기준 데이터, 지난주 다우 -3.5%·S&P -3.2% 급락 후 반등 지속 여부 주목",
+      "오라클 실적 발표(보도 기준)",
+      "백악관 리사 쿡 연준 이사 관련 위원회 회의(보도 기준, 일정 확인 필요)"
     ],
     "this_week": [
       "12/14(월) 오라클 실적 발표",
@@ -298,6 +299,10 @@
     {
       "title": "CNBC - Stock market next week: Dec. 14-18, 2026",
       "url": "https://www.cnbc.com/2026/12/11/stock-market-next-week-outlook-for-dec-14-18-2026-.html"
+    },
+    {
+      "title": "STL.News - Stock Market Closing Report December 11, 2026",
+      "url": "https://www.stl.news/stock-market-closing-report-december-11-2026/"
     }
   ],
   "price_source": "finnhub"
