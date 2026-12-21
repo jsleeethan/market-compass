@@ -1,40 +1,43 @@
 {
-  "date": "2026-12-21",
-  "date_display": "2026년 12월 21일",
+  "date": "2026-12-22",
+  "date_display": "2026년 12월 22일",
   "indices_us": [
     {
       "name": "DOW JONES",
       "value": "49,574.63",
-      "change_pct": 1.04
+      "change_pct": 0.41,
+      "note": "12/18(금) 종가 기준 · 12/21(월) 마감 미확보(추정)"
     },
     {
       "name": "S&P 500",
       "value": "7,301.33",
-      "change_pct": 1.15
+      "change_pct": 0.56,
+      "note": "12/18(금) 종가 기준 · 12/21(월) 마감 미확보(추정)"
     },
     {
       "name": "NASDAQ",
       "value": "24,888.18",
-      "change_pct": 1.79
+      "change_pct": 0.45,
+      "note": "12/18(금) 종가 기준 · 12/21(월) 마감 미확보(추정)"
     }
   ],
   "indices_extra": [
     {
       "name": "필라델피아 반도체 (SOX)",
       "value": "10,194.41",
-      "change_pct": -0.03,
+      "change_pct": -0.82,
       "note": "마이크론 급락에도 보합권 마감"
     },
     {
       "name": "MSCI 한국 (EWY)",
-      "value": "$125.38",
-      "change_pct": -2.64,
+      "value": "$127.41",
+      "change_pct": 1.62,
       "note": "(종가 일부 미확정)"
     },
     {
       "name": "MSCI 신흥국 (EEM)",
-      "value": "$57.05",
-      "change_pct": -0.83,
+      "value": "$57.54",
+      "change_pct": 0.86,
       "note": "(종가 일부 미확정)"
     },
     {
@@ -51,17 +54,17 @@
         {
           "ticker": "NVDA",
           "weight": 60,
-          "change_pct": 2.5
+          "change_pct": 0.16
         },
         {
           "ticker": "MU",
           "weight": 10,
-          "change_pct": -6.22
+          "change_pct": -0.79
         },
         {
           "ticker": "AMD",
           "weight": 8,
-          "change_pct": 1.12
+          "change_pct": -1.54
         }
       ]
     },
@@ -71,17 +74,17 @@
         {
           "ticker": "AAPL",
           "weight": 28,
-          "change_pct": 2.75
+          "change_pct": 1.26
         },
         {
           "ticker": "MSFT",
           "weight": 26,
-          "change_pct": 2.95
+          "change_pct": 1.46
         },
         {
           "ticker": "AMZN",
           "weight": 16,
-          "change_pct": 1.91
+          "change_pct": 1.98
         }
       ]
     },
@@ -91,7 +94,7 @@
         {
           "ticker": "TSLA",
           "weight": 12,
-          "change_pct": 4.6
+          "change_pct": -0.46
         }
       ]
     },
@@ -101,65 +104,65 @@
         {
           "ticker": "PANW",
           "weight": 12,
-          "change_pct": 4.61
+          "change_pct": 1.19
         },
         {
           "ticker": "CRWD",
           "weight": 10,
-          "change_pct": 5.82
+          "change_pct": 0.38
         },
         {
           "ticker": "FTNT",
           "weight": 6,
-          "change_pct": 5.76
+          "change_pct": 2.8
         }
       ]
     }
   ],
   "movers_up": [
     {
-      "name_kr": "다든 레스토랑",
-      "ticker": "DRI",
-      "change_pct": 5.99,
-      "reason": "회계 2분기 매출 32.9억 달러(+6%), 이익 가이던스 하단 상향"
-    },
-    {
-      "name_kr": "크라우드스트라이크",
-      "ticker": "CRWD",
-      "change_pct": 5.82,
-      "reason": "사이버보안주 동반 강세(뚜렷한 개별 재료는 미확인)"
-    },
-    {
       "name_kr": "포티넷",
       "ticker": "FTNT",
-      "change_pct": 5.76,
+      "change_pct": 2.8,
       "reason": "사이버보안 ETF(CIBR +4.3%) 급등에 동참"
     },
     {
-      "name_kr": "테슬라",
-      "ticker": "TSLA",
-      "change_pct": 4.6,
-      "reason": "트리플 위칭 속 대형주 강세 동반 상승(개별 재료 미확인)"
+      "name_kr": "나이키",
+      "ticker": "NKE",
+      "change_pct": 2.02,
+      "reason": ""
     },
     {
       "name_kr": "마이크로소프트",
       "ticker": "MSFT",
-      "change_pct": 2.95,
+      "change_pct": 1.46,
       "reason": "대형 기술주 반등 흐름에 상승"
+    },
+    {
+      "name_kr": "크라우드스트라이크",
+      "ticker": "CRWD",
+      "change_pct": 0.38,
+      "reason": "사이버보안주 동반 강세(뚜렷한 개별 재료는 미확인)"
     }
   ],
   "movers_down": [
     {
-      "name_kr": "나이키",
-      "ticker": "NKE",
-      "change_pct": -6.65,
-      "reason": "2분기 매출 예상 하회, 중국 매출 급감"
+      "name_kr": "다든 레스토랑",
+      "ticker": "DRI",
+      "change_pct": -1.45,
+      "reason": ""
     },
     {
       "name_kr": "마이크론",
       "ticker": "MU",
-      "change_pct": -6.22,
+      "change_pct": -0.79,
       "reason": "호실적에도 다음 분기 성장 둔화 가이던스와 수요 역풍(수출규제·중국 수요) 경고"
+    },
+    {
+      "name_kr": "테슬라",
+      "ticker": "TSLA",
+      "change_pct": -0.46,
+      "reason": ""
     }
   ],
   "themes": [
@@ -222,7 +225,7 @@
       "value": "미확인",
       "delta": "추정",
       "dir": "neu",
-      "text": "12/18 종가 미확보. 15일 외국인 대량 매도 국면에서 환율 급등 보도."
+      "text": "12/18 종가 미확보(추정). 15일 외국인 대량 매도 국면에서 환율 급등 보도."
     },
     {
       "emoji": "🛢️",
@@ -243,10 +246,10 @@
   ],
   "schedule": {
     "today": [
-      "월요일 · 한국 증시 개장(외국인 순매도 지속 여부, 마이크론 쇼크 영향 주목). 미국 증시는 18일 종가 기준이며 주요 지표 발표는 확인 필요"
+      "화요일 · 한국 증시 개장. 미국 12/21(월) 마감 데이터는 미확보로 12/18(금) 종가 기준 표기(추정). 외국인 순매도 지속 여부, 마이크론 쇼크 영향 주목"
     ],
     "this_week": [
-      "12/22~23 미국 11월 PCE 물가지수 · 3분기 GDP 수정치 · 소비자신뢰지수(발표일 확인 필요)",
+      "12/23 미국 11월 PCE 물가지수 · 3분기 GDP 수정치 · 소비자신뢰지수(발표일 확인 필요)",
       "12/24 미국 증시 조기 마감, 산타랠리 구간 시작",
       "12/25 크리스마스 미국·한국 증시 휴장"
     ],
