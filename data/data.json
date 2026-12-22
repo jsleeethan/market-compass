@@ -1,44 +1,44 @@
 {
-  "date": "2026-12-22",
-  "date_display": "2026년 12월 22일",
+  "date": "2026-12-23",
+  "date_display": "2026년 12월 23일",
   "indices_us": [
     {
       "name": "DOW JONES",
-      "value": "49,574.63",
-      "change_pct": 0.41,
-      "note": "12/18(금) 종가 기준 · 12/21(월) 마감 미확보(추정)"
+      "value": "49,781.23",
+      "change_pct": -0.05,
+      "note": "12/22 마감 기준(FMP 시세)"
     },
     {
       "name": "S&P 500",
-      "value": "7,301.33",
-      "change_pct": 0.56,
-      "note": "12/18(금) 종가 기준 · 12/21(월) 마감 미확보(추정)"
+      "value": "7,316.91",
+      "change_pct": -0.38,
+      "note": "12/22 마감 기준(FMP 시세)"
     },
     {
       "name": "NASDAQ",
-      "value": "24,888.18",
-      "change_pct": 0.45,
-      "note": "12/18(금) 종가 기준 · 12/21(월) 마감 미확보(추정)"
+      "value": "24,745.98",
+      "change_pct": -1.06,
+      "note": "12/22 마감 기준(FMP 시세)"
     }
   ],
   "indices_extra": [
     {
       "name": "필라델피아 반도체 (SOX)",
-      "value": "10,194.41",
-      "change_pct": -0.82,
-      "note": "마이크론 급락에도 보합권 마감"
+      "value": "미확인",
+      "change_pct": -4.68,
+      "note": "추정 · 엔비디아 -4.6%, AMD -5.8% 근거 추정치"
     },
     {
       "name": "MSCI 한국 (EWY)",
-      "value": "$127.41",
-      "change_pct": 1.62,
-      "note": "(종가 일부 미확정)"
+      "value": "$124.61",
+      "change_pct": -2.2,
+      "note": "미확보 (0은 자리표시값)"
     },
     {
       "name": "MSCI 신흥국 (EEM)",
-      "value": "$57.54",
-      "change_pct": 0.86,
-      "note": "(종가 일부 미확정)"
+      "value": "$56.69",
+      "change_pct": -1.48,
+      "note": "미확보 (0은 자리표시값)"
     },
     {
       "name": "코스피200 야간선물",
@@ -54,17 +54,12 @@
         {
           "ticker": "NVDA",
           "weight": 60,
-          "change_pct": 0.16
-        },
-        {
-          "ticker": "MU",
-          "weight": 10,
-          "change_pct": -0.79
+          "change_pct": -4.6
         },
         {
           "ticker": "AMD",
-          "weight": 8,
-          "change_pct": -1.54
+          "weight": 10,
+          "change_pct": -5.8
         }
       ]
     },
@@ -74,17 +69,17 @@
         {
           "ticker": "AAPL",
           "weight": 28,
-          "change_pct": 1.26
+          "change_pct": -0.14
         },
         {
           "ticker": "MSFT",
           "weight": 26,
-          "change_pct": 1.46
+          "change_pct": 0.03
         },
         {
           "ticker": "AMZN",
           "weight": 16,
-          "change_pct": 1.98
+          "change_pct": 1.19
         }
       ]
     },
@@ -94,7 +89,7 @@
         {
           "ticker": "TSLA",
           "weight": 12,
-          "change_pct": -0.46
+          "change_pct": 0.16
         }
       ]
     },
@@ -102,79 +97,63 @@
       "sector": "소프트웨어",
       "stocks": [
         {
-          "ticker": "PANW",
-          "weight": 12,
-          "change_pct": 1.19
-        },
-        {
-          "ticker": "CRWD",
-          "weight": 10,
-          "change_pct": 0.38
-        },
-        {
-          "ticker": "FTNT",
-          "weight": 6,
-          "change_pct": 2.8
+          "ticker": "MSFT",
+          "weight": 26,
+          "change_pct": 0.03
         }
       ]
     }
   ],
   "movers_up": [
     {
-      "name_kr": "포티넷",
-      "ticker": "FTNT",
-      "change_pct": 2.8,
-      "reason": "사이버보안 ETF(CIBR +4.3%) 급등에 동참"
-    },
-    {
-      "name_kr": "나이키",
-      "ticker": "NKE",
-      "change_pct": 2.02,
-      "reason": ""
-    },
-    {
-      "name_kr": "마이크로소프트",
-      "ticker": "MSFT",
-      "change_pct": 1.46,
-      "reason": "대형 기술주 반등 흐름에 상승"
-    },
-    {
-      "name_kr": "크라우드스트라이크",
-      "ticker": "CRWD",
-      "change_pct": 0.38,
-      "reason": "사이버보안주 동반 강세(뚜렷한 개별 재료는 미확인)"
-    }
-  ],
-  "movers_down": [
-    {
-      "name_kr": "다든 레스토랑",
-      "ticker": "DRI",
-      "change_pct": -1.45,
-      "reason": ""
-    },
-    {
-      "name_kr": "마이크론",
-      "ticker": "MU",
-      "change_pct": -0.79,
-      "reason": "호실적에도 다음 분기 성장 둔화 가이던스와 수요 역풍(수출규제·중국 수요) 경고"
+      "name_kr": "아마존",
+      "ticker": "AMZN",
+      "change_pct": 1.19,
+      "reason": "나스닥 약세 속에서도 대형 기술주 중 상대적 강세"
     },
     {
       "name_kr": "테슬라",
       "ticker": "TSLA",
-      "change_pct": -0.46,
-      "reason": ""
+      "change_pct": 0.16,
+      "reason": "소폭 상승, 뚜렷한 개별 재료는 미확인"
+    },
+    {
+      "name_kr": "마이크로소프트",
+      "ticker": "MSFT",
+      "change_pct": 0.03,
+      "reason": "보합권 방어, 개별 재료 미확인"
+    }
+  ],
+  "movers_down": [
+    {
+      "name_kr": "AMD",
+      "ticker": "AMD",
+      "change_pct": -5.8,
+      "reason": "반도체주 동반 급락(구체적 사유 미확인)"
+    },
+    {
+      "name_kr": "엔비디아",
+      "ticker": "NVDA",
+      "change_pct": -4.6,
+      "reason": "AI 반도체 매도세로 나스닥 약세 주도(구체적 사유 미확인)"
+    },
+    {
+      "name_kr": "애플",
+      "ticker": "AAPL",
+      "change_pct": -0.14,
+      "reason": "소폭 하락, 개별 재료 미확인"
     }
   ],
   "themes": [
     {
       "name": "반도체",
-      "tag": "혼조",
-      "comment": "SOX는 직전 이틀 급등 후 -0.03%로 보합. 마이크론 -6.2%, 엔비디아는 상승."
+      "tag": "약세",
+      "comment": "엔비디아 -4.6%, AMD -5.8% 급락해 나스닥 -1.1% 하락을 주도."
     },
     {
       "name": "자동차",
-      "tag": "강세",
-      "comment": "테슬라 +4.6% 상승. 타 완성차 수치는 미확보."
+      "tag": "중립",
+      "comment": "테슬라 +0.16%로 보합권. 타 완성차는 미확보."
     },
     {
       "name": "2차전지",
@@ -183,33 +162,33 @@
     },
     {
       "name": "대형기술주",
-      "tag": "강세",
-      "comment": "MSFT +2.95%, AAPL +2.75%, AMZN +1.91%로 나스닥 +1.9% 견인."
+      "tag": "혼조",
+      "comment": "아마존 +1.2%, MSFT 보합, 애플 -0.1%, 엔비디아 약세로 엇갈림."
     },
     {
       "name": "소프트웨어",
-      "tag": "강세",
-      "comment": "사이버보안주 급등(CRWD·FTNT +5.8%, PANW +4.6%)."
+      "tag": "중립",
+      "comment": "MSFT 보합 외 데이터 미확보(추정)."
     },
     {
       "name": "양자컴퓨터",
       "tag": "고변동",
-      "comment": "당일 시세 미확보. 올해 변동성이 큰 테마라 주의(추정)."
+      "comment": "당일 시세 미확보. 변동성 큰 테마라 주의(추정)."
     },
     {
       "name": "비트코인",
-      "tag": "중립",
-      "comment": "당일 시세 미확보로 방향성 판단 유보(추정)."
+      "tag": "강세",
+      "comment": "약 $47,970으로 24시간 +6.6% 반등. 연고점($116K) 대비로는 크게 낮은 수준."
     }
   ],
   "macro": [
     {
       "emoji": "🏦",
       "label": "미 10년물 국채금리",
-      "value": "4.98%",
-      "delta": "▼ 약 -1bp",
+      "value": "미확인",
+      "delta": "추정",
       "dir": "neu",
-      "text": "전일 4.99%에서 소폭 하락, 5% 부근 고금리 부담 지속."
+      "text": "12/22 수치 미확보(추정). 직전 확인값은 4.98% 부근."
     },
     {
       "emoji": "🪙",
@@ -217,7 +196,7 @@
       "value": "추가 인상 경계",
       "delta": "긴축 기조",
       "dir": "down",
-      "text": "시장은 내년 추가 인상을 경계. 윌리엄스 뉴욕연은 총재가 긴축 필요성 언급. 23일 PCE가 변수."
+      "text": "시장은 내년 추가 인상을 경계. 23일 PCE 발표가 변수."
     },
     {
       "emoji": "💱",
@@ -225,64 +204,51 @@
       "value": "미확인",
       "delta": "추정",
       "dir": "neu",
-      "text": "12/18 종가 미확보(추정). 15일 외국인 대량 매도 국면에서 환율 급등 보도."
+      "text": "12/22 종가 미확보(추정)."
     },
     {
       "emoji": "🛢️",
       "label": "WTI 유가",
-      "value": "약 $80.95",
-      "delta": "▼ -0.7%",
+      "value": "미확인",
+      "delta": "추정",
       "dir": "neu",
-      "text": "장중 선물 기준. 에너지 섹터는 S&P 내 최강세(+2% 이상)."
+      "text": "12/22 수치 미확보(추정). 직전 확인값은 약 $81."
     },
     {
       "emoji": "📉",
       "label": "코스피 동향",
-      "value": "5,150.48",
-      "delta": "▼ -0.06%",
-      "dir": "down",
-      "text": "18일 외국인 11거래일 연속 순매도, 기관 4,228억원 순매수. 장중 5,236선까지 올랐다가 상승분 반납. 삼성전자 17만8,100원(-0.5%)."
+      "value": "미확인",
+      "delta": "추정",
+      "dir": "neu",
+      "text": "12/22 종가 미확보(추정). 직전 확인값 5,150선(12/18). 미 반도체 급락이 부담."
     }
   ],
   "schedule": {
     "today": [
-      "화요일 · 한국 증시 개장. 미국 12/21(월) 마감 데이터는 미확보로 12/18(금) 종가 기준 표기(추정). 외국인 순매도 지속 여부, 마이크론 쇼크 영향 주목"
+      "12/23(수) 미국 11월 PCE 물가지수 · 3분기 GDP 수정치 · 소비자신뢰지수(발표일 확인 필요). 반도체 급락 후 한국 증시 반응 주목"
     ],
     "this_week": [
-      "12/23 미국 11월 PCE 물가지수 · 3분기 GDP 수정치 · 소비자신뢰지수(발표일 확인 필요)",
-      "12/24 미국 증시 조기 마감, 산타랠리 구간 시작",
+      "12/24 미국 증시 조기 마감, 산타랠리 구간",
       "12/25 크리스마스 미국·한국 증시 휴장"
     ],
     "this_month": [
-      "12/31 연말 마감 · 증시 4개월 연속 하락 여부 주목",
-      "12월 중 한국 연말 배당락·폐장 일정 확인 필요"
+      "12/31 연말 마감 · 한국 폐장일",
+      "12월 중 연말 배당락 일정 확인 필요"
     ]
   },
   "disclaimer": "본 리포트는 공개 뉴스 기반 자동 요약으로 투자 자문이 아닙니다. 일부 미확보 수치는 '추정'으로 표기됩니다.",
   "sources": [
     {
-      "title": "뉴스핌 - 뉴욕증시 사흘 연속 상승 마감",
+      "title": "Financial Modeling Prep - 시세(지수·종목·BTC)",
+      "url": "https://financialmodelingprep.com"
+    },
+    {
+      "title": "뉴스핌 - 뉴욕증시 (12/19)",
       "url": "https://www.newspim.com/news/view/20261219000025"
-    },
-    {
-      "title": "The Company Chronicle - Stocks close higher a third day (12/18/2026)",
-      "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
-    },
-    {
-      "title": "MTN 마감시황 (12/16)",
-      "url": "https://news.mtn.co.kr/article/2026121615453456981"
     },
     {
       "title": "Finnhub (정규장 종가)",
       "url": "https://finnhub.io"
-    },
-    {
-      "title": "Yahoo Finance - How major US stock indexes fared Friday 12/18/2026",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212032624.html"
-    },
-    {
-      "title": "MTN 마감시황 (12/18 코스피)",
-      "url": "https://news.mtn.co.kr/article/2026121816012076604"
     }
   ],
   "price_source": "finnhub"
