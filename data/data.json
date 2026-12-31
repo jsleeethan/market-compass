@@ -1,50 +1,50 @@
 {
-  "date": "2026-12-31",
-  "date_display": "2026년 12월 31일",
+  "date": "2027-01-01",
+  "date_display": "2027년 1월 1일",
   "indices_us": [
     {
       "name": "DOW JONES",
-      "value": "50,539.15",
-      "change_pct": -0.99,
-      "note": "12/30(수) 마감 미확보 · 직전 확보 수치 이월(추정)"
+      "value": "50,456",
+      "change_pct": -0.91,
+      "note": "12/31 마감 미확보 · 직전 확보 수치(12/29 부근) 이월(추정)"
     },
     {
       "name": "S&P 500",
-      "value": "7,430.93",
-      "change_pct": -0.9,
-      "note": "12/30(수) 마감 미확보 · 직전 확보 수치 이월(추정)"
+      "value": "7,393.40",
+      "change_pct": -0.85,
+      "note": "12/31 마감 미확보 · 직전 확보 수치(12/29 부근) 이월(추정)"
     },
     {
       "name": "NASDAQ",
-      "value": "25,187.15",
-      "change_pct": -0.84,
-      "note": "12/30(수) 마감 미확보 · 직전 확보 수치 이월(추정)"
+      "value": "24,936.33",
+      "change_pct": -0.91,
+      "note": "12/31 마감 미확보 · 직전 확보 수치(12/29 부근) 이월(추정)"
     }
   ],
   "indices_extra": [
     {
       "name": "필라델피아 반도체 (SOX)",
       "value": "미확인",
-      "change_pct": -1.54,
-      "note": "12/30(수) 마감 미확보 · 직전 확보 수치 이월(추정)"
+      "change_pct": -1.56,
+      "note": "12/31 마감 미확보 · 직전 확보 수치(12/29 부근) 이월(추정)"
     },
     {
       "name": "MSCI 한국 (EWY)",
-      "value": "$123.73",
-      "change_pct": -0.91,
-      "note": "12/30(수) 마감 미확보 · 직전 확보 수치 이월()"
+      "value": "$123.33",
+      "change_pct": -0.32,
+      "note": "12/31 마감 미확보 · 직전 확보 수치(12/29 부근) 이월()"
     },
     {
       "name": "MSCI 신흥국 (EEM)",
-      "value": "$56.37",
-      "change_pct": -0.63,
-      "note": "12/30(수) 마감 미확보 · 직전 확보 수치 이월()"
+      "value": "$56.42",
+      "change_pct": 0.09,
+      "note": "12/31 마감 미확보 · 직전 확보 수치(12/29 부근) 이월()"
     },
     {
       "name": "코스피200 야간선물",
       "value": "미확인",
       "change_pct": 0.3,
-      "note": "12/30(수) 마감 미확보 · 직전 확보 수치 이월(추정)"
+      "note": "12/31 마감 미확보 · 직전 확보 수치(12/29 부근) 이월(추정)"
     }
   ],
   "heatmap": [
@@ -54,32 +54,32 @@
         {
           "ticker": "NVDA",
           "weight": 60,
-          "change_pct": -2.46
+          "change_pct": -1.33
         },
         {
           "ticker": "AVGO",
           "weight": 25,
-          "change_pct": -1.08
+          "change_pct": -1.74
         },
         {
           "ticker": "AMD",
           "weight": 12,
-          "change_pct": -0.82
+          "change_pct": -1.41
         },
         {
           "ticker": "MU",
           "weight": 8,
-          "change_pct": -1.98
+          "change_pct": -2.61
         },
         {
           "ticker": "AMAT",
           "weight": 6,
-          "change_pct": -2.32
+          "change_pct": -1.68
         },
         {
           "ticker": "INTC",
           "weight": 5,
-          "change_pct": -1.62
+          "change_pct": -1.86
         }
       ]
     },
@@ -89,27 +89,27 @@
         {
           "ticker": "AAPL",
           "weight": 28,
-          "change_pct": -1.0
+          "change_pct": -0.78
         },
         {
           "ticker": "MSFT",
           "weight": 27,
-          "change_pct": 0.07
+          "change_pct": -1.05
         },
         {
           "ticker": "GOOGL",
           "weight": 22,
-          "change_pct": -1.23
+          "change_pct": -0.28
         },
         {
           "ticker": "AMZN",
           "weight": 20,
-          "change_pct": -0.78
+          "change_pct": -0.67
         },
         {
           "ticker": "META",
           "weight": 15,
-          "change_pct": -2.34
+          "change_pct": -0.29
         }
       ]
     },
@@ -119,17 +119,17 @@
         {
           "ticker": "TSLA",
           "weight": 40,
-          "change_pct": 0.86
+          "change_pct": 0.63
         },
         {
           "ticker": "GM",
           "weight": 5,
-          "change_pct": 0.01
+          "change_pct": -0.35
         },
         {
           "ticker": "F",
           "weight": 4,
-          "change_pct": -0.72
+          "change_pct": -0.32
         }
       ]
     },
@@ -139,12 +139,12 @@
         {
           "ticker": "ALB",
           "weight": 3,
-          "change_pct": -2.51
+          "change_pct": 1.96
         },
         {
           "ticker": "QS",
           "weight": 2,
-          "change_pct": -2.32
+          "change_pct": 0.2
         }
       ]
     },
@@ -154,22 +154,22 @@
         {
           "ticker": "MSFT",
           "weight": 30,
-          "change_pct": 0.07
+          "change_pct": -1.05
         },
         {
           "ticker": "ORCL",
           "weight": 12,
-          "change_pct": -1.6
+          "change_pct": -2.1
         },
         {
           "ticker": "CRM",
           "weight": 8,
-          "change_pct": -2.14
+          "change_pct": -0.27
         },
         {
           "ticker": "PLTR",
           "weight": 10,
-          "change_pct": 2.11
+          "change_pct": -1.12
         }
       ]
     }
@@ -178,63 +178,63 @@
     {
       "name_kr": "테슬라",
       "ticker": "TSLA",
-      "change_pct": 0.86,
-      "reason": ""
-    },
-    {
-      "name_kr": "액슨 엔터프라이즈",
-      "ticker": "AXON",
-      "change_pct": 0.8,
-      "reason": ""
-    },
-    {
-      "name_kr": "마이크로소프트",
-      "ticker": "MSFT",
-      "change_pct": 0.07,
+      "change_pct": 0.63,
       "reason": ""
     }
   ],
   "movers_down": [
     {
-      "name_kr": "어플라이드 머티어리얼즈",
-      "ticker": "AMAT",
-      "change_pct": -2.32,
-      "reason": ""
-    },
-    {
       "name_kr": "마이크론",
       "ticker": "MU",
-      "change_pct": -1.98,
+      "change_pct": -2.61,
       "reason": "메모리주 차익실현, 반도체 지수 주간 약세 지속"
+    },
+    {
+      "name_kr": "액슨 엔터프라이즈",
+      "ticker": "AXON",
+      "change_pct": -2.3,
+      "reason": ""
     },
     {
       "name_kr": "인텔",
       "ticker": "INTC",
-      "change_pct": -1.62,
+      "change_pct": -1.86,
       "reason": ""
     },
     {
-      "name_kr": "알파벳",
-      "ticker": "GOOGL",
-      "change_pct": -1.23,
-      "reason": ""
-    },
-    {
-      "name_kr": "태피스트리",
-      "ticker": "TPR",
-      "change_pct": -1.06,
+      "name_kr": "어플라이드 머티어리얼즈",
+      "ticker": "AMAT",
+      "change_pct": -1.68,
       "reason": ""
     },
     {
       "name_kr": "마벨 테크놀로지",
       "ticker": "MRVL",
-      "change_pct": -1.04,
+      "change_pct": -1.53,
       "reason": ""
     },
     {
       "name_kr": "제너락",
       "ticker": "GNRC",
-      "change_pct": -0.12,
+      "change_pct": -1.33,
+      "reason": ""
+    },
+    {
+      "name_kr": "마이크로소프트",
+      "ticker": "MSFT",
+      "change_pct": -1.05,
+      "reason": ""
+    },
+    {
+      "name_kr": "알파벳",
+      "ticker": "GOOGL",
+      "change_pct": -0.28,
+      "reason": ""
+    },
+    {
+      "name_kr": "태피스트리",
+      "ticker": "TPR",
+      "change_pct": -0.2,
       "reason": ""
     }
   ],
@@ -298,7 +298,7 @@
       "value": "1,330~1,360원대",
       "delta": "추정",
       "dir": "neu",
-      "text": "12/22 기사 기준 연말 1,330~1,360원 등락 전망, 성탄절 휴장으로 거래 한산"
+      "text": "12/22 기사 기준 연말 1,330~1,360원 등락 전망, 성탄절 휴장으로 거래 한산 (12/31 종가 미확보, 추정)"
     },
     {
       "emoji": "🛢️",
@@ -314,22 +314,21 @@
       "value": "미확인",
       "delta": "추정",
       "dir": "neu",
-      "text": "12/30 코스피 마감 미확보(추정). 연말 폐장일 수급 주목"
+      "text": "12/31 코스피 마감 미확보(추정). 1/1 신정 휴장, 1/4 첫 거래일 수급 주목"
     }
   ],
   "schedule": {
     "today": [
-      "목요일: 12/30 美 정규장 마감 결과 한국 시장 반영(수치 미확보, 추정)",
-      "한국 연말 폐장일(추정)",
-      "美 주간 신규 실업수당 청구(추정)"
+      "1/1(금) 신정 · 미국·한국 증시 휴장",
+      "새해 첫날 특별한 경제지표 발표 없음(추정)"
     ],
     "this_week": [
-      "12/31(목) 미국 연말 마감",
-      "1/1(금) 미국·한국 증시 휴장"
+      "1/2(토) 휴장 이후 1/4(월) 한국·미국 새해 첫 거래일(추정)",
+      "美 12월 FOMC 의사록·ISM 제조업지수 등 연초 지표(추정)"
     ],
     "this_month": [
-      "연말 윈도드레싱·배당락 수급",
-      "1월 FOMC 및 12월 고용지표 대기"
+      "1월 FOMC 및 12월 고용지표 대기",
+      "美 4분기 어닝시즌 시작, 연초 효과 · 배당락 이후 수급 주목"
     ]
   },
   "disclaimer": "본 리포트는 공개 뉴스 기반 자동 요약으로 투자 자문이 아닙니다. 일부 미확보 수치는 '추정'으로 표기됩니다.",
@@ -361,6 +360,10 @@
     {
       "title": "Week Ahead - Dec 28th (Trading Economics)",
       "url": "https://tradingeconomics.com/articles/12242026175241.htm"
+    },
+    {
+      "title": "Wall Street indices end year's final session (참고, 12/29 부근 수치)",
+      "url": "https://www.thestar.com.my/business/2026/01/01/wall-street-indices-end-year039s-final-session-lower"
     }
   ],
   "price_source": "finnhub"
